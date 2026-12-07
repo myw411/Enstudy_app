@@ -1,0 +1,27 @@
+{
+  "id": "amr-01",
+  "titleKo": "장애물 대응 묻기",
+  "intentKo": "누군가 로봇의 길을 막으면 로봇은 어떻게 하나요?",
+  "chunks": ["what does", "the robot", "do", "if someone", "blocks its path"],
+  "answers": [
+    {
+      "order": [0, 1, 2, 3, 4],
+      "text": "What does the robot do if someone blocks its path?"
+    },
+    {
+      "order": [3, 4, 0, 1, 2],
+      "text": "If someone blocks its path, what does the robot do?"
+    }
+  ],
+  "questionAudio": "question.wav",
+  "reply": {
+    "text": "It slows down first, then stops if the path is still blocked.",
+    "audio": "reply.wav"
+  },
+  "followUp": {
+    "intentKo": "계속 막혀 있으면 기다리나요, 아니면 다른 길을 찾나요?",
+    "text": "If the path stays blocked, does it wait or find another route?",
+    "audio": "follow-up.wav"
+  },
+  "audioSource": "en-US TTS"
+}

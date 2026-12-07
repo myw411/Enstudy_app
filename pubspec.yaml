@@ -1,0 +1,30 @@
+name: enstudy_app
+description: CES 부스에서 묻고 듣고 되묻는 개인용 오프라인 회화 노트
+publish_to: none
+version: 0.1.0+1
+environment:
+  sdk: ^3.12.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/characters/
+    - assets/photos/
+    - lesson-demos/amr-obstacle-response/lesson.json
+    - lesson-demos/amr-obstacle-response/question.wav
+    - lesson-demos/amr-obstacle-response/reply.wav
+    - lesson-demos/amr-obstacle-response/follow-up.wav
+    - lesson-demos/amr-obstacle-response/cart-question.wav
+    - lesson-demos/amr-obstacle-response/cart-reply.wav
+    - lesson-demos/amr-obstacle-response/cart-follow-up.wav
+    - lesson-demos/amr-obstacle-response/question-condition-first.wav
+    - lesson-demos/amr-obstacle-response/cart-condition-first.wav

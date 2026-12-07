@@ -23,5 +23,30 @@
     "text": "If the path stays blocked, does it wait or find another route?",
     "audio": "follow-up.wav"
   },
-  "audioSource": "en-US TTS"
+  "audioSource": "en-US TTS",
+  "label": "사람이 길을 막을 때",
+  "conditionFirstAudio": "question-condition-first.wav",
+  "replyKo": "먼저 속도를 줄이고 길이 계속 막혀 있으면 멈춥니다.",
+  "register": "중립적인 현장 회화",
+  "terms": [
+    {"word":"AMR","meaning":"자율이동로봇","kind":"약어","example":"Does this AMR work in narrow aisles?"},
+    {"word":"block its path","meaning":"이동 경로를 막다","kind":"일반 표현","example":"What does the robot do if someone blocks its path?"},
+    {"word":"aisle","meaning":"선반이나 좌석 사이의 통로","kind":"일반 명사","example":"What if a cart blocks the aisle?"},
+    {"word":"route","meaning":"목적지로 가는 경로","kind":"일반 명사","example":"Does it wait or find another route?"}
+  ],
+  "variations": [{
+    "id": "amr-cart",
+    "label": "카트가 통로를 막을 때",
+    "intentKo": "카트가 통로를 막으면 로봇은 어떻게 하나요?",
+    "chunks": ["what does", "the robot", "do", "if a cart", "blocks the aisle"],
+    "answers": [
+      {"order":[0,1,2,3,4],"text":"What does the robot do if a cart blocks the aisle?"},
+      {"order":[3,4,0,1,2],"text":"If a cart blocks the aisle, what does the robot do?"}
+    ],
+    "questionAudio": "cart-question.wav",
+    "conditionFirstAudio": "cart-condition-first.wav",
+    "reply": {"text":"It waits briefly, then looks for another route.","audio":"cart-reply.wav"},
+    "replyKo": "잠시 기다렸다가 다른 경로를 찾습니다.",
+    "followUp": {"intentKo":"다른 경로를 찾기 전에 얼마나 기다리나요?","text":"How long does it wait before it looks for another route?","audio":"cart-follow-up.wav"}
+  }]
 }
